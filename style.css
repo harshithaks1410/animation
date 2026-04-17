@@ -1,0 +1,251 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    color: white;
+
+    background: linear-gradient(-45deg, #141e30, #243b55, #00c6ff);
+    background-size: 400% 400%;
+    animation: bgMove 8s infinite;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0%; }
+    50% { background-position: 100%; }
+    100% { background-position: 0%; }
+}
+
+h1 {
+    text-shadow: 
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff,
+        0 0 40px #00f7ff;
+}
+
+/* 🎮 Glass UI */
+#gameBoard {
+    display: grid;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px;
+}
+
+/* 🧩 Cards */
+.card {
+    width: 80px;
+    height: 80px;
+    perspective: 1000px;
+}
+
+.inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.card.flip .inner {
+    transform: rotateY(180deg);
+}
+
+.front, .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    backface-visibility: hidden;
+}
+
+.back {
+    background: rgba(0, 198, 255, 0.7);
+}
+
+.front {
+    background: white;
+    color: black;
+    transform: rotateY(180deg);
+}
+
+/* 🎉 Animations */
+.match {
+    animation: glow 0.5s;
+}
+
+@keyframes glow {
+    50% { transform: scale(1.2); }
+}
+
+.wrong {
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    50% { transform: translateX(10px); }
+}
+
+/* 🎭 Character box */
+#characterBox {
+    margin-top: 10px;
+}
+#leaderboard {
+    list-style: none;
+    padding: 0;
+}
+
+#leaderboard li {
+    background: rgba(255,255,255,0.2);
+    margin: 5px;
+    padding: 8px;
+    border-radius: 10px;
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    color: white;
+
+    background: url("https://images.unsplash.com/photo-1612831662701-4c6c6b6c6f1c") no-repeat center center/cover;
+}
+h1 {
+    text-shadow: 0 0 10px #00c6ff, 0 0 20px #00c6ff;
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    color: #00f7ff;
+
+    background: radial-gradient(circle at center, #0f2027, #000000);
+    overflow-x: hidden;
+}
+
+/* 🌟 Canvas for particles */
+#particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.firework {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: yellow;
+    border-radius: 50%;
+    animation: explode 1s ease-out;
+}
+
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(10); opacity: 0; }
+}
+#menuScreen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#menuScreen button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #00f7ff;
+    color: black;
+    transition: 0.3s;
+}
+
+#menuScreen button:hover {
+    transform: scale(1.1);
+}
+/* 👄 Talking effect */
+.talking {
+    animation: talkAnim 0.3s infinite;
+}
+
+@keyframes talkAnim {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1, 0.9); }
+    100% { transform: scale(1); }
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    color: #00f7ff;
+
+    background: radial-gradient(circle at center, #0f2027, #000000);
+
+    overflow: hidden;
+}
+
+/* Glow effect */
+h1 {
+    text-shadow: 0 0 10px #00f7ff, 0 0 30px #00f7ff;
+}
+#particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+/* 🌌 Parallax container */
+#parallax {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -2;
+}
+
+/* 🌟 Layers */
+.layer {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-repeat: repeat;
+    opacity: 0.4;
+}
+
+/* Different depth layers */
+.layer:nth-child(1) {
+    background-image: radial-gradient(#00f7ff 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+
+.layer:nth-child(2) {
+    background-image: radial-gradient(#ff00ff 1px, transparent 1px);
+    background-size: 80px 80px;
+}
+
+.layer:nth-child(3) {
+    background-image: radial-gradient(#00ffcc 2px, transparent 2px);
+    background-size: 120px 120px;
+}
+
+/* 🎬 Cinematic dark overlay */
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, transparent 40%, black 90%);
+    z-index: -1;
+}
+#menuScreen {
+    transform: perspective(1000px) translateZ(50px);
+    transition: transform 0.3s;
+}
+
+#menuScreen:hover {
+    transform: perspective(1000px) translateZ(80px);
+}

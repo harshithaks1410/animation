@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>🧠 Memory Game Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+    <div id="parallax">
+    <div class="layer" data-speed="2"></div>
+    <div class="layer" data-speed="4"></div>
+    <div class="layer" data-speed="6"></div>
+</div>
+    <canvas id="particles"></canvas>
+<div id="menuScreen">
+    <h1>🧠 Brain Game</h1>
+
+    <button onclick="startGameFromMenu()">▶ Start Game</button>
+    <button onclick="showLeaderboard()">🏆 Leaderboard</button>
+    <button onclick="exitGame()">❌ Exit</button>
+</div>
+
+<div id="gameScreen" style="display:none;">
+<h1>🧠 Memory Training Game</h1>
+
+<div id="info">
+    Level: <span id="level">1</span> |
+    Moves: <span id="moves">0</span>
+</div>
+
+<div id="gameBoard"></div>
+
+<div id="characterBox">
+    <lottie-player id="avatar"
+        src="https://assets10.lottiefiles.com/packages/lf20_1pxqjqps.json"
+        background="transparent"
+        speed="1"
+        style="width:150px;height:150px;"
+        loop autoplay>
+    </lottie-player>
+
+    <p id="message">Click Start Game</p>
+</div>
+<input type="text" id="playerName" placeholder="Enter your name">
+
+<h2>🏆 Leaderboard</h2>
+<ul id="leaderboard"></ul>
+
+<button onclick="startGame()">Start Game</button>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
